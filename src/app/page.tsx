@@ -125,10 +125,10 @@ export default function Home() {
             className="relative mx-auto mt-8 h-[420px] w-[88%] overflow-hidden rounded-[48%_48%_4%_4%] bg-[#d9c9ff] md:absolute md:right-[8%] md:top-0 md:mt-0 md:h-[570px] md:w-[36%]"
           >
             <img
-              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1200"
-              alt="Fashion editorial model"
-              className="h-full w-full object-cover object-center"
-            />
+  src="/hero-ciscograiled.jpg"
+  alt="CISCOGRAILED Fashion"
+  className="h-full w-full object-cover object-center"
+/>
             <div className="absolute bottom-5 left-5 rounded-full bg-white px-4 py-2 text-[10px] font-bold tracking-widest">
               NEW DROP / 001
             </div>
